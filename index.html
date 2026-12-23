@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashik Farhath – Investment Banking Operations</title>
+<meta name="description" content="Portfolio of Ashik Farhath: MBA Finance graduate, CIBOP-certified, with experience in stock broking, software testing and IT operations.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F7F4;
+  --surface:#FFFFFF;
+  --ink:#16222E;
+  --muted:#586675;
+  --rule:#D5DAD6;
+  --navy:#12304A;
+  --green:#1F6B52;
+  --green-soft:#E3EFE9;
+  --focus:#1F6B52;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#0F1A24;
+    --surface:#16232F;
+    --ink:#E6ECEF;
+    --muted:#9DAAB5;
+    --rule:#2A3A48;
+    --navy:#9CC3E3;
+    --green:#6FCBA3;
+    --green-soft:#183328;
+    --focus:#6FCBA3;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0F1A24;--surface:#16232F;--ink:#E6ECEF;--muted:#9DAAB5;--rule:#2A3A48;
+  --navy:#9CC3E3;--green:#6FCBA3;--green-soft:#183328;--focus:#6FCBA3;color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;line-height:1.6;
+}
+a{color:var(--green);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:3px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,"Times New Roman",serif;color:var(--navy);margin:0;line-height:1.2}
+
+.layout{max-width:1120px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:320px 1fr;gap:72px}
+
+/* Left column */
+.side{position:sticky;top:0;align-self:start;padding:48px 0 32px;max-height:100vh;overflow-y:auto;display:flex;flex-direction:column}
+.photo{width:140px;height:140px;border-radius:50%;object-fit:cover;object-position:center 20%;margin-bottom:22px;border:3px solid var(--rule);display:block}
+.side h1{font-size:40px;font-weight:700;letter-spacing:-.01em}
+.role{margin:10px 0 0;font-size:18px;color:var(--green);font-weight:500}
+.pitch{margin:22px 0 0;color:var(--muted);font-size:15px}
+.contact{list-style:none;margin:32px 0 0;padding:0;font-size:15px}
+.contact li{padding:8px 0;border-top:1px solid var(--rule)}
+.contact li:last-child{border-bottom:1px solid var(--rule)}
+.contact span{display:block;font-size:13px;color:var(--muted)}
+.contact a{color:var(--ink);text-decoration:none;font-weight:500}
+.contact a:hover{color:var(--green);text-decoration:underline}
+.nav{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px}
+.nav a{color:var(--muted);text-decoration:none}
+.nav a:hover{color:var(--green)}
+.theme{margin-top:auto;align-self:flex-start;background:none;border:1px solid var(--rule);color:var(--muted);
+  padding:7px 14px;border-radius:6px;font:inherit;font-size:14px;cursor:pointer}
+.theme:hover{color:var(--ink);border-color:var(--muted)}
+
+/* Right column */
+main{padding:72px 0 80px}
+section{padding-bottom:56px;scroll-margin-top:32px}
+section+section{padding-top:8px}
+h2{font-size:26px;padding-bottom:12px;border-bottom:2px solid var(--navy);margin-bottom:24px}
+p{margin:0 0 14px}
+.lead{font-size:18px;line-height:1.65}
+
+/* Highlights as a settlement-ledger table */
+.facts{width:100%;border-collapse:collapse;margin-top:28px;font-size:15px}
+.facts th,.facts td{text-align:left;padding:11px 0;border-top:1px solid var(--rule);vertical-align:top}
+.facts tr:last-child th,.facts tr:last-child td{border-bottom:1px solid var(--rule)}
+.facts th{width:34%;font-weight:500;color:var(--muted);padding-right:16px}
+
+/* Experience timeline: genuinely chronological */
+.job{display:grid;grid-template-columns:150px 1fr;gap:8px 28px;padding:22px 0;border-top:1px solid var(--rule)}
+.job:first-of-type{border-top:0;padding-top:0}
+.when{font-size:14px;color:var(--muted);line-height:1.5}
+.when strong{display:block;color:var(--ink);font-weight:500}
+.job h3{font-size:20px}
+.job .org{margin:2px 0 12px;color:var(--green);font-weight:500;font-size:15px}
+.job ul{margin:0;padding-left:20px}
+.job li{margin-bottom:8px}
+.job li::marker{color:var(--green)}
+
+/* Skills */
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skills li{list-style:none;background:var(--green-soft);color:var(--ink);border-radius:6px;padding:7px 13px;font-size:15px}
+.skills{margin:0;padding:0}
+
+/* Education / certs / courses */
+.entry{display:grid;grid-template-columns:150px 1fr;gap:4px 28px;padding:14px 0;border-top:1px solid var(--rule)}
+.entry:first-of-type{border-top:0;padding-top:0}
+.entry h3{font-size:18px}
+.entry .sub{color:var(--muted);font-size:15px}
+.modules{margin:12px 0 0;padding:0;list-style:none;font-size:15px}
+.modules li{padding:8px 0;border-top:1px solid var(--rule)}
+.modules b{font-weight:600;color:var(--ink)}
+
+footer{border-top:1px solid var(--rule);padding:24px 0 48px;color:var(--muted);font-size:14px}
+
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr;gap:0}
+  .side{position:static;max-height:none;overflow:visible;padding:40px 0 8px}
+  .theme{margin-top:24px}
+  main{padding-top:32px}
+}
+@media (max-width:560px){
+  .side h1{font-size:36px}
+  .job,.entry{grid-template-columns:1fr}
+  .facts th{width:40%}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+  <header class="side">
+    <img class="photo" src="profile.jpg" alt="Portrait of Ashik Farhath" width="140" height="140">
+    <h1>Ashik Farhath</h1>
+    <p class="role">Investment Banking Operations</p>
+    <p class="pitch">MBA Finance graduate and CIBOP-certified professional with hands-on experience in stock broking, software testing and IT operations.</p>
+    <ul class="contact">
+      <li><span>Email</span><a href="mailto:ashikfarhath27@gmail.com">ashikfarhath27@gmail.com</a></li>
+      <li><span>Phone</span><a href="tel:+918754292308">8754292308</a></li>
+      <li><span>Location</span>Chennai, India</li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/ashik-farhath" target="_blank" rel="noopener">linkedin.com/in/ashik-farhath</a></li>
+      <li><span>GitHub</span><a href="https://github.com/ashikfarhath27-create" target="_blank" rel="noopener">github.com/ashikfarhath27-create</a></li>
+      <li><span>YouTube</span><a href="https://youtu.be/OH8H8biADLs" target="_blank" rel="noopener">youtu.be/OH8H8biADLs</a></li>
+    </ul>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#projects">Project</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Switch colour theme">Switch theme</button>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>Professional summary</h2>
+      <p class="lead">MBA Finance graduate with professional experience in stock broking, software testing and IT operations. I completed the Certified Investment Banking Operations Professional (CIBOP) programme, building knowledge of financial markets, the trade life cycle, trade settlement and corporate actions.</p>
+      <p>I am skilled in data validation, documentation, process coordination and problem-solving, and I am building a career in investment banking and financial services operations.</p>
+      <table class="facts">
+        <tr><th scope="row">Target field</th><td>Investment banking and financial services operations</td></tr>
+        <tr><th scope="row">Qualifications</th><td>MBA (Finance), CIBOP, NISM Series VIII</td></tr>
+        <tr><th scope="row">Experience</th><td>Stock broking, software testing, IT operations</td></tr>
+        <tr><th scope="row">Countries worked in</th><td>India, United Arab Emirates, Singapore</td></tr>
+      </table>
+    </section>
+
+    <section id="experience">
+      <h2>Professional experience</h2>
+
+      <article class="job">
+        <div class="when"><strong>09/2025 – 08/2026</strong>Singapore</div>
+        <div>
+          <h3>IT Support Consultant</h3>
+          <p class="org">ServiceNow</p>
+          <ul>
+            <li>Coordinated IT asset allocation, tracking and collection for employees and clients, supporting efficient equipment management.</li>
+            <li>Streamlined onboarding and offboarding coordination by managing equipment handovers and maintaining accurate asset records.</li>
+            <li>Collaborated with clients, vendors and internal teams to resolve operational requirements and support uninterrupted service delivery.</li>
+            <li>Monitored IT equipment records and followed up on pending allocations, returns and handovers to maintain accurate asset tracking.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when"><strong>10/2024 – 04/2025</strong>United Arab Emirates</div>
+        <div>
+          <h3>Stock Broker</h3>
+          <p class="org">Sigma One Capital</p>
+          <ul>
+            <li>Generated prospective client leads through outbound cold calling, targeted follow-ups and relationship-building activities.</li>
+            <li>Promoted brokerage products, investment services and trading facilities to prospective clients.</li>
+            <li>Converted prospective leads into potential brokerage clients by explaining account-opening procedures and investment services.</li>
+            <li>Developed client relationships through regular communication and follow-ups to support business development.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when"><strong>04/2022 – 05/2024</strong>Chennai, India</div>
+        <div>
+          <h3>Associate Business Analyst</h3>
+          <p class="org">Azentio Software Private Limited</p>
+          <ul>
+            <li>Performed manual testing of insurance software applications to verify functionality and business workflows.</li>
+            <li>Conducted functional testing to identify application issues and ensure expected system behaviour.</li>
+            <li>Participated in insurance software project development and enhancement activities through application testing and validation.</li>
+            <li>Worked on three major software upgrades, performing regression testing and verifying application functionality after changes.</li>
+            <li>Coordinated with development teams to report defects, verify fixes and ensure application quality.</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>Financial Markets Knowledge</li>
+        <li>Problem-Solving &amp; Analytical Skills</li>
+        <li>Quality Assurance</li>
+        <li>Manual &amp; Functional Testing</li>
+        <li>Process Management &amp; Documentation</li>
+        <li>Asset Tracking &amp; Inventory Management</li>
+        <li>Data Validation &amp; Reporting</li>
+        <li>Microsoft Excel</li>
+        <li>Client &amp; Stakeholder Coordination</li>
+        <li>Team Collaboration</li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="when">08/2020 – 09/2022<br>Thanjavur</div>
+        <div><h3>MBA – Finance</h3><div class="sub">Gnanam School of Business</div></div>
+      </div>
+      <div class="entry">
+        <div class="when">04/2017 – 05/2020<br>Coimbatore</div>
+        <div><h3>BBA – Information Systems</h3><div class="sub">PSG College of Arts &amp; Science</div></div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications and courses</h2>
+      <div class="entry">
+        <div class="when">2024</div>
+        <div><h3>NISM Series VIII</h3><div class="sub">Equity Derivatives Certification Examination</div></div>
+      </div>
+      <div class="entry">
+        <div class="when">09/2026 – 12/2026<br>Chennai, India</div>
+        <div>
+          <h3>Certified Investment Banking Operations Professional (CIBOP)</h3>
+          <div class="sub">Imarticus Learning</div>
+          <ul class="modules">
+            <li><b>Financial Markets:</b> Securities Markets and Financial Instruments</li>
+            <li><b>Trade Operations:</b> Trade Life Cycle, STO and RDM</li>
+            <li><b>Post-Trade Operations:</b> Custody Operations and Reconciliation</li>
+            <li><b>Securities Services:</b> Corporate Actions and Trade Settlement</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Project</h2>
+      <div class="entry">
+        <div class="when">04/2022 – 09/2022</div>
+        <div>
+          <h3>A Study on Customer Satisfaction Towards Online Shopping Compared to Traditional Shopping</h3>
+          <div class="sub">Academic project, MBA Finance</div>
+          <ul class="modules">
+            <li>Designed structured questionnaires to collect customer feedback on online and traditional shopping experiences.</li>
+            <li>Conducted primary data collection by gathering responses from multiple participants.</li>
+            <li>Validated and organised survey data to maintain accuracy and consistency for analysis.</li>
+            <li>Analysed customer preferences, identifying the growing preference for online shopping due to attractive offers, discounts and convenience.</li>
+            <li>Compared customer satisfaction levels across both shopping methods based on pricing, product availability, convenience and overall shopping experience.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>© <span id="year">2026</span> Ashik Farhath</footer>
+  </main>
+</div>
+
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById("theme");
+  document.getElementById("year").textContent=new Date().getFullYear();
+  btn.addEventListener("click",function(){
+    var dark=window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var current=root.getAttribute("data-theme")||(dark?"dark":"light");
+    root.setAttribute("data-theme",current==="dark"?"light":"dark");
+  });
+})();
+</script>
+</body>
+</html>
